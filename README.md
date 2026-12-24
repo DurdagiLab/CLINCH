@@ -215,7 +215,7 @@ The code and the weights are archived at
 ```bibtex
 @software{sayyah_clinch,
   author  = {Sayyah, Ehsan and Tunç, Hüseyin and Durdağı, Serdar},
-  title   = {CLINCH, interaction-resolved de novo design for HIV-1 protease},
+  title   = {CLINCH: Distributional interaction fingerprints with supervised attention and in-distribution-constrained reinforcement learning for de novo molecular design},
   year    = {2026},
   doi     = {10.5281/zenodo.23982077},
   url     = {https://github.com/ehsansyh/CLINCH}
